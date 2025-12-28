@@ -1,0 +1,25 @@
+{
+  "num_servers": 10,
+  "num_links": 20,
+  "server_cpu_range": [8.0, 32.0],
+  "server_mem_range": [16.0, 128.0],
+  "link_bandwidth_range": [100.0, 1000.0],
+  "link_latency_range": [1.0, 10.0],
+  "num_sfcs": 100,
+  "sfc_length_range": [2, 6],
+  "arrival_rate": 0.1,
+  "deadline_range": [100.0, 1000.0],
+  "trusted_server_ratio": 0.3,
+  "security_level_distribution": {
+    "1": 0.1,
+    "2": 0.3,
+    "3": 0.5,
+    "4": 0.1
+  },
+  "num_runs": 10,
+  "warmup_time": 100.0,
+  "simulation_time": 1000.0,
+  "num_federated_clients": 3,
+  "federated_rounds": 10,
+  "local_epochs": 5
+}

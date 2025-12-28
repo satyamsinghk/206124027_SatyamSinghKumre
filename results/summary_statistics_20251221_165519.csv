@@ -1,0 +1,6 @@
+Algorithm,Avg_E2E_Delay_Mean,Avg_E2E_Delay_Std,Acceptance_Rate_Mean,Acceptance_Rate_Std,Resource_Util_Mean,Resource_Util_Std,Security_Score_Mean,Security_Score_Std
+baseline,26.7832,0.314501764700931,1.0,0.0,0.0,0.0,0.0,0.0
+advanced_baseline,26.3776,0.09741786283839346,1.0,0.0,0.0,0.0,0.0,0.0
+drl,26.817919105737154,0.27660431326080764,1.0,0.0,0.0,0.0,0.0,0.0
+federated,26.6336,0.4164409201795613,1.0,0.0,0.0,0.0,0.0,0.0
+security_aware,26.877964638199103,0.28411626082404223,1.0,0.0,0.0,0.0,0.5187159153439154,0.025075202431236645

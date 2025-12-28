@@ -1,0 +1,999 @@
+version 3
+run General-0-20251227-18:05:51-3028
+attr configname General
+attr datetime 20251227-18:05:51
+attr datetimef 20251227-180551
+attr experiment General
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network nfv_simulator.NFVSimulation
+attr processid 3028
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 42
+config network nfv_simulator.NFVSimulation
+config sim-time-limit 1000s
+config cpu-time-limit 3600s
+config warmup-period 100s
+config cmdenv-express-mode false
+config cmdenv-autoflush true
+config cmdenv-status-frequency 1s
+config qtenv-default-config true
+config seed-set 42
+config **.numServers 10
+config **.numSFCs 100
+config **.simulationTime 1000s
+config **.server[*].cpuCapacity 16GHz
+config **.server[*].memCapacity 64GB
+config **.server[*].isTrusted false
+config **.server[0].isTrusted true
+config **.server[1].isTrusted true
+config **.server[2].isTrusted true
+config **.vnf[*].processingDelay 5ms
+config **.vnf[*].cpuRequirement 2GHz
+config **.vnf[*].memRequirement 4GB
+config **.sfcManager.arrivalRate 0.1Hz
+config **.sfcManager.numServers 10
+config **.sfcManager.numSFCs 100
+config **.trafficGen.packetRate 10Hz
+config **.trafficGen.packetSize 1500B
+config **.trafficGen.interArrivalTime 0.1s
+config **.vector-recording true
+config **.scalar-recording true
+config **.statistic-recording true
+config output-scalar-file results/scalars.sca
+config output-vector-file results/vectors.vec
+config output-scalar-file-append false
+config output-vector-file-append false
+
+scalar NFVSimulation.server[0] cpuUtilization 0
+scalar NFVSimulation.server[0] memUtilization 0
+scalar NFVSimulation.server[0] overallUtilization 0
+scalar NFVSimulation.server[1] cpuUtilization 0
+scalar NFVSimulation.server[1] memUtilization 0
+scalar NFVSimulation.server[1] overallUtilization 0
+scalar NFVSimulation.server[2] cpuUtilization 0
+scalar NFVSimulation.server[2] memUtilization 0
+scalar NFVSimulation.server[2] overallUtilization 0
+scalar NFVSimulation.server[3] cpuUtilization 0
+scalar NFVSimulation.server[3] memUtilization 0
+scalar NFVSimulation.server[3] overallUtilization 0
+scalar NFVSimulation.server[4] cpuUtilization 0
+scalar NFVSimulation.server[4] memUtilization 0
+scalar NFVSimulation.server[4] overallUtilization 0
+scalar NFVSimulation.server[5] cpuUtilization 0
+scalar NFVSimulation.server[5] memUtilization 0
+scalar NFVSimulation.server[5] overallUtilization 0
+scalar NFVSimulation.server[6] cpuUtilization 0
+scalar NFVSimulation.server[6] memUtilization 0
+scalar NFVSimulation.server[6] overallUtilization 0
+scalar NFVSimulation.server[7] cpuUtilization 0
+scalar NFVSimulation.server[7] memUtilization 0
+scalar NFVSimulation.server[7] overallUtilization 0
+scalar NFVSimulation.server[8] cpuUtilization 0
+scalar NFVSimulation.server[8] memUtilization 0
+scalar NFVSimulation.server[8] overallUtilization 0
+scalar NFVSimulation.server[9] cpuUtilization 0
+scalar NFVSimulation.server[9] memUtilization 0
+scalar NFVSimulation.server[9] overallUtilization 0
+scalar NFVSimulation.server[0] cpuUtilization 0
+scalar NFVSimulation.server[0] memUtilization 0
+scalar NFVSimulation.server[0] overallUtilization 0
+scalar NFVSimulation.server[1] cpuUtilization 0
+scalar NFVSimulation.server[1] memUtilization 0
+scalar NFVSimulation.server[1] overallUtilization 0
+scalar NFVSimulation.server[2] cpuUtilization 0
+scalar NFVSimulation.server[2] memUtilization 0
+scalar NFVSimulation.server[2] overallUtilization 0
+scalar NFVSimulation.server[3] cpuUtilization 0
+scalar NFVSimulation.server[3] memUtilization 0
+scalar NFVSimulation.server[3] overallUtilization 0
+scalar NFVSimulation.server[4] cpuUtilization 0
+scalar NFVSimulation.server[4] memUtilization 0
+scalar NFVSimulation.server[4] overallUtilization 0
+scalar NFVSimulation.server[5] cpuUtilization 0
+scalar NFVSimulation.server[5] memUtilization 0
+scalar NFVSimulation.server[5] overallUtilization 0
+scalar NFVSimulation.server[6] cpuUtilization 0
+scalar NFVSimulation.server[6] memUtilization 0
+scalar NFVSimulation.server[6] overallUtilization 0
+scalar NFVSimulation.server[7] cpuUtilization 0
+scalar NFVSimulation.server[7] memUtilization 0
+scalar NFVSimulation.server[7] overallUtilization 0
+scalar NFVSimulation.server[8] cpuUtilization 0
+scalar NFVSimulation.server[8] memUtilization 0
+scalar NFVSimulation.server[8] overallUtilization 0
+scalar NFVSimulation.server[9] cpuUtilization 0
+scalar NFVSimulation.server[9] memUtilization 0
+scalar NFVSimulation.server[9] overallUtilization 0
+scalar NFVSimulation.server[0] cpuUtilization 0
+scalar NFVSimulation.server[0] memUtilization 0
+scalar NFVSimulation.server[0] overallUtilization 0
+scalar NFVSimulation.server[1] cpuUtilization 0
+scalar NFVSimulation.server[1] memUtilization 0
+scalar NFVSimulation.server[1] overallUtilization 0
+scalar NFVSimulation.server[2] cpuUtilization 0
+scalar NFVSimulation.server[2] memUtilization 0
+scalar NFVSimulation.server[2] overallUtilization 0
+scalar NFVSimulation.server[3] cpuUtilization 0
+scalar NFVSimulation.server[3] memUtilization 0
+scalar NFVSimulation.server[3] overallUtilization 0
+scalar NFVSimulation.server[4] cpuUtilization 0
+scalar NFVSimulation.server[4] memUtilization 0
+scalar NFVSimulation.server[4] overallUtilization 0
+scalar NFVSimulation.server[5] cpuUtilization 0
+scalar NFVSimulation.server[5] memUtilization 0
+scalar NFVSimulation.server[5] overallUtilization 0
+scalar NFVSimulation.server[6] cpuUtilization 0
+scalar NFVSimulation.server[6] memUtilization 0
+scalar NFVSimulation.server[6] overallUtilization 0
+scalar NFVSimulation.server[7] cpuUtilization 0
+scalar NFVSimulation.server[7] memUtilization 0
+scalar NFVSimulation.server[7] overallUtilization 0
+scalar NFVSimulation.server[8] cpuUtilization 0
+scalar NFVSimulation.server[8] memUtilization 0
+scalar NFVSimulation.server[8] overallUtilization 0
+scalar NFVSimulation.server[9] cpuUtilization 0
+scalar NFVSimulation.server[9] memUtilization 0
+scalar NFVSimulation.server[9] overallUtilization 0
+scalar NFVSimulation.server[0] cpuUtilization 0
+scalar NFVSimulation.server[0] memUtilization 0
+scalar NFVSimulation.server[0] overallUtilization 0
+scalar NFVSimulation.server[1] cpuUtilization 0
+scalar NFVSimulation.server[1] memUtilization 0
+scalar NFVSimulation.server[1] overallUtilization 0
+scalar NFVSimulation.server[2] cpuUtilization 0
+scalar NFVSimulation.server[2] memUtilization 0
+scalar NFVSimulation.server[2] overallUtilization 0
+scalar NFVSimulation.server[3] cpuUtilization 0
+scalar NFVSimulation.server[3] memUtilization 0
+scalar NFVSimulation.server[3] overallUtilization 0
+scalar NFVSimulation.server[4] cpuUtilization 0
+scalar NFVSimulation.server[4] memUtilization 0
+scalar NFVSimulation.server[4] overallUtilization 0
+scalar NFVSimulation.server[5] cpuUtilization 0
+scalar NFVSimulation.server[5] memUtilization 0
+scalar NFVSimulation.server[5] overallUtilization 0
+scalar NFVSimulation.server[6] cpuUtilization 0
+scalar NFVSimulation.server[6] memUtilization 0
+scalar NFVSimulation.server[6] overallUtilization 0
+scalar NFVSimulation.server[7] cpuUtilization 0
+scalar NFVSimulation.server[7] memUtilization 0
+scalar NFVSimulation.server[7] overallUtilization 0
+scalar NFVSimulation.server[8] cpuUtilization 0
+scalar NFVSimulation.server[8] memUtilization 0
+scalar NFVSimulation.server[8] overallUtilization 0
+scalar NFVSimulation.server[9] cpuUtilization 0
+scalar NFVSimulation.server[9] memUtilization 0
+scalar NFVSimulation.server[9] overallUtilization 0
+par NFVSimulation.server[0].out.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.server[0].out.channel disabled false
+attr mutable ""
+par NFVSimulation.server[0].out.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.server[0].out.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.server[0].out.channel ber 0
+attr mutable ""
+par NFVSimulation.server[0].out.channel per 0
+attr mutable ""
+par NFVSimulation.vnf[0].out.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.vnf[0].out.channel disabled false
+attr mutable ""
+par NFVSimulation.vnf[0].out.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.vnf[0].out.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.vnf[0].out.channel ber 0
+attr mutable ""
+par NFVSimulation.vnf[0].out.channel per 0
+attr mutable ""
+par NFVSimulation.server[1].out.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.server[1].out.channel disabled false
+attr mutable ""
+par NFVSimulation.server[1].out.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.server[1].out.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.server[1].out.channel ber 0
+attr mutable ""
+par NFVSimulation.server[1].out.channel per 0
+attr mutable ""
+par NFVSimulation.vnf[1].out.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.vnf[1].out.channel disabled false
+attr mutable ""
+par NFVSimulation.vnf[1].out.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.vnf[1].out.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.vnf[1].out.channel ber 0
+attr mutable ""
+par NFVSimulation.vnf[1].out.channel per 0
+attr mutable ""
+par NFVSimulation.server[2].out.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.server[2].out.channel disabled false
+attr mutable ""
+par NFVSimulation.server[2].out.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.server[2].out.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.server[2].out.channel ber 0
+attr mutable ""
+par NFVSimulation.server[2].out.channel per 0
+attr mutable ""
+par NFVSimulation.vnf[2].out.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.vnf[2].out.channel disabled false
+attr mutable ""
+par NFVSimulation.vnf[2].out.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.vnf[2].out.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.vnf[2].out.channel ber 0
+attr mutable ""
+par NFVSimulation.vnf[2].out.channel per 0
+attr mutable ""
+par NFVSimulation.server[3].out.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.server[3].out.channel disabled false
+attr mutable ""
+par NFVSimulation.server[3].out.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.server[3].out.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.server[3].out.channel ber 0
+attr mutable ""
+par NFVSimulation.server[3].out.channel per 0
+attr mutable ""
+par NFVSimulation.vnf[3].out.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.vnf[3].out.channel disabled false
+attr mutable ""
+par NFVSimulation.vnf[3].out.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.vnf[3].out.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.vnf[3].out.channel ber 0
+attr mutable ""
+par NFVSimulation.vnf[3].out.channel per 0
+attr mutable ""
+par NFVSimulation.server[4].out.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.server[4].out.channel disabled false
+attr mutable ""
+par NFVSimulation.server[4].out.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.server[4].out.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.server[4].out.channel ber 0
+attr mutable ""
+par NFVSimulation.server[4].out.channel per 0
+attr mutable ""
+par NFVSimulation.vnf[4].out.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.vnf[4].out.channel disabled false
+attr mutable ""
+par NFVSimulation.vnf[4].out.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.vnf[4].out.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.vnf[4].out.channel ber 0
+attr mutable ""
+par NFVSimulation.vnf[4].out.channel per 0
+attr mutable ""
+par NFVSimulation.server[5].out.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.server[5].out.channel disabled false
+attr mutable ""
+par NFVSimulation.server[5].out.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.server[5].out.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.server[5].out.channel ber 0
+attr mutable ""
+par NFVSimulation.server[5].out.channel per 0
+attr mutable ""
+par NFVSimulation.vnf[5].out.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.vnf[5].out.channel disabled false
+attr mutable ""
+par NFVSimulation.vnf[5].out.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.vnf[5].out.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.vnf[5].out.channel ber 0
+attr mutable ""
+par NFVSimulation.vnf[5].out.channel per 0
+attr mutable ""
+par NFVSimulation.server[6].out.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.server[6].out.channel disabled false
+attr mutable ""
+par NFVSimulation.server[6].out.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.server[6].out.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.server[6].out.channel ber 0
+attr mutable ""
+par NFVSimulation.server[6].out.channel per 0
+attr mutable ""
+par NFVSimulation.vnf[6].out.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.vnf[6].out.channel disabled false
+attr mutable ""
+par NFVSimulation.vnf[6].out.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.vnf[6].out.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.vnf[6].out.channel ber 0
+attr mutable ""
+par NFVSimulation.vnf[6].out.channel per 0
+attr mutable ""
+par NFVSimulation.server[7].out.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.server[7].out.channel disabled false
+attr mutable ""
+par NFVSimulation.server[7].out.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.server[7].out.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.server[7].out.channel ber 0
+attr mutable ""
+par NFVSimulation.server[7].out.channel per 0
+attr mutable ""
+par NFVSimulation.vnf[7].out.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.vnf[7].out.channel disabled false
+attr mutable ""
+par NFVSimulation.vnf[7].out.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.vnf[7].out.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.vnf[7].out.channel ber 0
+attr mutable ""
+par NFVSimulation.vnf[7].out.channel per 0
+attr mutable ""
+par NFVSimulation.server[8].out.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.server[8].out.channel disabled false
+attr mutable ""
+par NFVSimulation.server[8].out.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.server[8].out.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.server[8].out.channel ber 0
+attr mutable ""
+par NFVSimulation.server[8].out.channel per 0
+attr mutable ""
+par NFVSimulation.vnf[8].out.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.vnf[8].out.channel disabled false
+attr mutable ""
+par NFVSimulation.vnf[8].out.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.vnf[8].out.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.vnf[8].out.channel ber 0
+attr mutable ""
+par NFVSimulation.vnf[8].out.channel per 0
+attr mutable ""
+par NFVSimulation.server[9].out.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.server[9].out.channel disabled false
+attr mutable ""
+par NFVSimulation.server[9].out.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.server[9].out.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.server[9].out.channel ber 0
+attr mutable ""
+par NFVSimulation.server[9].out.channel per 0
+attr mutable ""
+par NFVSimulation.vnf[9].out.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.vnf[9].out.channel disabled false
+attr mutable ""
+par NFVSimulation.vnf[9].out.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.vnf[9].out.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.vnf[9].out.channel ber 0
+attr mutable ""
+par NFVSimulation.vnf[9].out.channel per 0
+attr mutable ""
+par NFVSimulation.sfcManager.out[0].channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.sfcManager.out[0].channel disabled false
+attr mutable ""
+par NFVSimulation.sfcManager.out[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.sfcManager.out[0].channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.sfcManager.out[0].channel ber 0
+attr mutable ""
+par NFVSimulation.sfcManager.out[0].channel per 0
+attr mutable ""
+par NFVSimulation.vnf[0].controlOut.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.vnf[0].controlOut.channel disabled false
+attr mutable ""
+par NFVSimulation.vnf[0].controlOut.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.vnf[0].controlOut.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.vnf[0].controlOut.channel ber 0
+attr mutable ""
+par NFVSimulation.vnf[0].controlOut.channel per 0
+attr mutable ""
+par NFVSimulation.sfcManager.out[1].channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.sfcManager.out[1].channel disabled false
+attr mutable ""
+par NFVSimulation.sfcManager.out[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.sfcManager.out[1].channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.sfcManager.out[1].channel ber 0
+attr mutable ""
+par NFVSimulation.sfcManager.out[1].channel per 0
+attr mutable ""
+par NFVSimulation.vnf[1].controlOut.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.vnf[1].controlOut.channel disabled false
+attr mutable ""
+par NFVSimulation.vnf[1].controlOut.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.vnf[1].controlOut.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.vnf[1].controlOut.channel ber 0
+attr mutable ""
+par NFVSimulation.vnf[1].controlOut.channel per 0
+attr mutable ""
+par NFVSimulation.sfcManager.out[2].channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.sfcManager.out[2].channel disabled false
+attr mutable ""
+par NFVSimulation.sfcManager.out[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.sfcManager.out[2].channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.sfcManager.out[2].channel ber 0
+attr mutable ""
+par NFVSimulation.sfcManager.out[2].channel per 0
+attr mutable ""
+par NFVSimulation.vnf[2].controlOut.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.vnf[2].controlOut.channel disabled false
+attr mutable ""
+par NFVSimulation.vnf[2].controlOut.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.vnf[2].controlOut.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.vnf[2].controlOut.channel ber 0
+attr mutable ""
+par NFVSimulation.vnf[2].controlOut.channel per 0
+attr mutable ""
+par NFVSimulation.sfcManager.out[3].channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.sfcManager.out[3].channel disabled false
+attr mutable ""
+par NFVSimulation.sfcManager.out[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.sfcManager.out[3].channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.sfcManager.out[3].channel ber 0
+attr mutable ""
+par NFVSimulation.sfcManager.out[3].channel per 0
+attr mutable ""
+par NFVSimulation.vnf[3].controlOut.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.vnf[3].controlOut.channel disabled false
+attr mutable ""
+par NFVSimulation.vnf[3].controlOut.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.vnf[3].controlOut.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.vnf[3].controlOut.channel ber 0
+attr mutable ""
+par NFVSimulation.vnf[3].controlOut.channel per 0
+attr mutable ""
+par NFVSimulation.sfcManager.out[4].channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.sfcManager.out[4].channel disabled false
+attr mutable ""
+par NFVSimulation.sfcManager.out[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.sfcManager.out[4].channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.sfcManager.out[4].channel ber 0
+attr mutable ""
+par NFVSimulation.sfcManager.out[4].channel per 0
+attr mutable ""
+par NFVSimulation.vnf[4].controlOut.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.vnf[4].controlOut.channel disabled false
+attr mutable ""
+par NFVSimulation.vnf[4].controlOut.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.vnf[4].controlOut.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.vnf[4].controlOut.channel ber 0
+attr mutable ""
+par NFVSimulation.vnf[4].controlOut.channel per 0
+attr mutable ""
+par NFVSimulation.sfcManager.out[5].channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.sfcManager.out[5].channel disabled false
+attr mutable ""
+par NFVSimulation.sfcManager.out[5].channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.sfcManager.out[5].channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.sfcManager.out[5].channel ber 0
+attr mutable ""
+par NFVSimulation.sfcManager.out[5].channel per 0
+attr mutable ""
+par NFVSimulation.vnf[5].controlOut.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.vnf[5].controlOut.channel disabled false
+attr mutable ""
+par NFVSimulation.vnf[5].controlOut.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.vnf[5].controlOut.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.vnf[5].controlOut.channel ber 0
+attr mutable ""
+par NFVSimulation.vnf[5].controlOut.channel per 0
+attr mutable ""
+par NFVSimulation.sfcManager.out[6].channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.sfcManager.out[6].channel disabled false
+attr mutable ""
+par NFVSimulation.sfcManager.out[6].channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.sfcManager.out[6].channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.sfcManager.out[6].channel ber 0
+attr mutable ""
+par NFVSimulation.sfcManager.out[6].channel per 0
+attr mutable ""
+par NFVSimulation.vnf[6].controlOut.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.vnf[6].controlOut.channel disabled false
+attr mutable ""
+par NFVSimulation.vnf[6].controlOut.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.vnf[6].controlOut.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.vnf[6].controlOut.channel ber 0
+attr mutable ""
+par NFVSimulation.vnf[6].controlOut.channel per 0
+attr mutable ""
+par NFVSimulation.sfcManager.out[7].channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.sfcManager.out[7].channel disabled false
+attr mutable ""
+par NFVSimulation.sfcManager.out[7].channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.sfcManager.out[7].channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.sfcManager.out[7].channel ber 0
+attr mutable ""
+par NFVSimulation.sfcManager.out[7].channel per 0
+attr mutable ""
+par NFVSimulation.vnf[7].controlOut.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.vnf[7].controlOut.channel disabled false
+attr mutable ""
+par NFVSimulation.vnf[7].controlOut.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.vnf[7].controlOut.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.vnf[7].controlOut.channel ber 0
+attr mutable ""
+par NFVSimulation.vnf[7].controlOut.channel per 0
+attr mutable ""
+par NFVSimulation.sfcManager.out[8].channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.sfcManager.out[8].channel disabled false
+attr mutable ""
+par NFVSimulation.sfcManager.out[8].channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.sfcManager.out[8].channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.sfcManager.out[8].channel ber 0
+attr mutable ""
+par NFVSimulation.sfcManager.out[8].channel per 0
+attr mutable ""
+par NFVSimulation.vnf[8].controlOut.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.vnf[8].controlOut.channel disabled false
+attr mutable ""
+par NFVSimulation.vnf[8].controlOut.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.vnf[8].controlOut.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.vnf[8].controlOut.channel ber 0
+attr mutable ""
+par NFVSimulation.vnf[8].controlOut.channel per 0
+attr mutable ""
+par NFVSimulation.sfcManager.out[9].channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.sfcManager.out[9].channel disabled false
+attr mutable ""
+par NFVSimulation.sfcManager.out[9].channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.sfcManager.out[9].channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.sfcManager.out[9].channel ber 0
+attr mutable ""
+par NFVSimulation.sfcManager.out[9].channel per 0
+attr mutable ""
+par NFVSimulation.vnf[9].controlOut.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.vnf[9].controlOut.channel disabled false
+attr mutable ""
+par NFVSimulation.vnf[9].controlOut.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.vnf[9].controlOut.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.vnf[9].controlOut.channel ber 0
+attr mutable ""
+par NFVSimulation.vnf[9].controlOut.channel per 0
+attr mutable ""
+par NFVSimulation.trafficGen.out.channel typename "\"ned.DatarateChannel\""
+par NFVSimulation.trafficGen.out.channel disabled false
+attr mutable ""
+par NFVSimulation.trafficGen.out.channel delay 0.01s
+attr mutable ""
+attr unit s
+par NFVSimulation.trafficGen.out.channel datarate 1e+09bps
+attr mutable ""
+attr unit bps
+par NFVSimulation.trafficGen.out.channel ber 0
+attr mutable ""
+par NFVSimulation.trafficGen.out.channel per 0
+attr mutable ""
+par NFVSimulation.server[0] typename "\"nfv_simulator.PhysicalServer\""
+par NFVSimulation.server[0] cpuCapacity 16GHz
+attr unit GHz
+par NFVSimulation.server[0] memCapacity 64GB
+attr unit GB
+par NFVSimulation.server[0] cpuUsed 0GHz
+attr unit GHz
+par NFVSimulation.server[0] memUsed 0GB
+attr unit GB
+par NFVSimulation.server[0] isTrusted false
+par NFVSimulation.server[0] x 0m
+attr unit m
+par NFVSimulation.server[0] y 0m
+attr unit m
+scalar NFVSimulation.server[0] totalPacketsProcessed 0
+scalar NFVSimulation.server[0] totalProcessingTime 0
+scalar NFVSimulation.server[0] finalCpuUtilization 0
+scalar NFVSimulation.server[0] finalMemUtilization 0
+par NFVSimulation.server[1] typename "\"nfv_simulator.PhysicalServer\""
+par NFVSimulation.server[1] cpuCapacity 16GHz
+attr unit GHz
+par NFVSimulation.server[1] memCapacity 64GB
+attr unit GB
+par NFVSimulation.server[1] cpuUsed 0GHz
+attr unit GHz
+par NFVSimulation.server[1] memUsed 0GB
+attr unit GB
+par NFVSimulation.server[1] isTrusted false
+par NFVSimulation.server[1] x 0m
+attr unit m
+par NFVSimulation.server[1] y 0m
+attr unit m
+scalar NFVSimulation.server[1] totalPacketsProcessed 0
+scalar NFVSimulation.server[1] totalProcessingTime 0
+scalar NFVSimulation.server[1] finalCpuUtilization 0.13125
+scalar NFVSimulation.server[1] finalMemUtilization 0.06265625
+par NFVSimulation.server[2] typename "\"nfv_simulator.PhysicalServer\""
+par NFVSimulation.server[2] cpuCapacity 16GHz
+attr unit GHz
+par NFVSimulation.server[2] memCapacity 64GB
+attr unit GB
+par NFVSimulation.server[2] cpuUsed 0GHz
+attr unit GHz
+par NFVSimulation.server[2] memUsed 0GB
+attr unit GB
+par NFVSimulation.server[2] isTrusted false
+par NFVSimulation.server[2] x 0m
+attr unit m
+par NFVSimulation.server[2] y 0m
+attr unit m
+scalar NFVSimulation.server[2] totalPacketsProcessed 0
+scalar NFVSimulation.server[2] totalProcessingTime 0
+scalar NFVSimulation.server[2] finalCpuUtilization 0.125
+scalar NFVSimulation.server[2] finalMemUtilization 0.0625
+par NFVSimulation.server[3] typename "\"nfv_simulator.PhysicalServer\""
+par NFVSimulation.server[3] cpuCapacity 16GHz
+attr unit GHz
+par NFVSimulation.server[3] memCapacity 64GB
+attr unit GB
+par NFVSimulation.server[3] cpuUsed 0GHz
+attr unit GHz
+par NFVSimulation.server[3] memUsed 0GB
+attr unit GB
+par NFVSimulation.server[3] isTrusted false
+par NFVSimulation.server[3] x 0m
+attr unit m
+par NFVSimulation.server[3] y 0m
+attr unit m
+scalar NFVSimulation.server[3] totalPacketsProcessed 0
+scalar NFVSimulation.server[3] totalProcessingTime 0
+scalar NFVSimulation.server[3] finalCpuUtilization 0
+scalar NFVSimulation.server[3] finalMemUtilization 0
+par NFVSimulation.server[4] typename "\"nfv_simulator.PhysicalServer\""
+par NFVSimulation.server[4] cpuCapacity 16GHz
+attr unit GHz
+par NFVSimulation.server[4] memCapacity 64GB
+attr unit GB
+par NFVSimulation.server[4] cpuUsed 0GHz
+attr unit GHz
+par NFVSimulation.server[4] memUsed 0GB
+attr unit GB
+par NFVSimulation.server[4] isTrusted false
+par NFVSimulation.server[4] x 0m
+attr unit m
+par NFVSimulation.server[4] y 0m
+attr unit m
+scalar NFVSimulation.server[4] totalPacketsProcessed 0
+scalar NFVSimulation.server[4] totalProcessingTime 0
+scalar NFVSimulation.server[4] finalCpuUtilization 0.125
+scalar NFVSimulation.server[4] finalMemUtilization 0.0625
+par NFVSimulation.server[5] typename "\"nfv_simulator.PhysicalServer\""
+par NFVSimulation.server[5] cpuCapacity 16GHz
+attr unit GHz
+par NFVSimulation.server[5] memCapacity 64GB
+attr unit GB
+par NFVSimulation.server[5] cpuUsed 0GHz
+attr unit GHz
+par NFVSimulation.server[5] memUsed 0GB
+attr unit GB
+par NFVSimulation.server[5] isTrusted false
+par NFVSimulation.server[5] x 0m
+attr unit m
+par NFVSimulation.server[5] y 0m
+attr unit m
+scalar NFVSimulation.server[5] totalPacketsProcessed 0
+scalar NFVSimulation.server[5] totalProcessingTime 0
+scalar NFVSimulation.server[5] finalCpuUtilization 0.13125
+scalar NFVSimulation.server[5] finalMemUtilization 0.06265625
+par NFVSimulation.server[6] typename "\"nfv_simulator.PhysicalServer\""
+par NFVSimulation.server[6] cpuCapacity 16GHz
+attr unit GHz
+par NFVSimulation.server[6] memCapacity 64GB
+attr unit GB
+par NFVSimulation.server[6] cpuUsed 0GHz
+attr unit GHz
+par NFVSimulation.server[6] memUsed 0GB
+attr unit GB
+par NFVSimulation.server[6] isTrusted false
+par NFVSimulation.server[6] x 0m
+attr unit m
+par NFVSimulation.server[6] y 0m
+attr unit m
+scalar NFVSimulation.server[6] totalPacketsProcessed 0
+scalar NFVSimulation.server[6] totalProcessingTime 0
+scalar NFVSimulation.server[6] finalCpuUtilization 0
+scalar NFVSimulation.server[6] finalMemUtilization 0
+par NFVSimulation.server[7] typename "\"nfv_simulator.PhysicalServer\""
+par NFVSimulation.server[7] cpuCapacity 16GHz
+attr unit GHz
+par NFVSimulation.server[7] memCapacity 64GB
+attr unit GB
+par NFVSimulation.server[7] cpuUsed 0GHz
+attr unit GHz
+par NFVSimulation.server[7] memUsed 0GB
+attr unit GB
+par NFVSimulation.server[7] isTrusted false
+par NFVSimulation.server[7] x 0m
+attr unit m
+par NFVSimulation.server[7] y 0m
+attr unit m
+scalar NFVSimulation.server[7] totalPacketsProcessed 0
+scalar NFVSimulation.server[7] totalProcessingTime 0
+scalar NFVSimulation.server[7] finalCpuUtilization 0.375
+scalar NFVSimulation.server[7] finalMemUtilization 0.1875
+par NFVSimulation.server[8] typename "\"nfv_simulator.PhysicalServer\""
+par NFVSimulation.server[8] cpuCapacity 16GHz
+attr unit GHz
+par NFVSimulation.server[8] memCapacity 64GB
+attr unit GB
+par NFVSimulation.server[8] cpuUsed 0GHz
+attr unit GHz
+par NFVSimulation.server[8] memUsed 0GB
+attr unit GB
+par NFVSimulation.server[8] isTrusted false
+par NFVSimulation.server[8] x 0m
+attr unit m
+par NFVSimulation.server[8] y 0m
+attr unit m
+scalar NFVSimulation.server[8] totalPacketsProcessed 0
+scalar NFVSimulation.server[8] totalProcessingTime 0
+scalar NFVSimulation.server[8] finalCpuUtilization 0
+scalar NFVSimulation.server[8] finalMemUtilization 0
+par NFVSimulation.server[9] typename "\"nfv_simulator.PhysicalServer\""
+par NFVSimulation.server[9] cpuCapacity 16GHz
+attr unit GHz
+par NFVSimulation.server[9] memCapacity 64GB
+attr unit GB
+par NFVSimulation.server[9] cpuUsed 0GHz
+attr unit GHz
+par NFVSimulation.server[9] memUsed 0GB
+attr unit GB
+par NFVSimulation.server[9] isTrusted false
+par NFVSimulation.server[9] x 0m
+attr unit m
+par NFVSimulation.server[9] y 0m
+attr unit m
+scalar NFVSimulation.server[9] totalPacketsProcessed 0
+scalar NFVSimulation.server[9] totalProcessingTime 0
+scalar NFVSimulation.server[9] finalCpuUtilization 0
+scalar NFVSimulation.server[9] finalMemUtilization 0
+par NFVSimulation.vnf[0] typename "\"nfv_simulator.VNFModule\""
+par NFVSimulation.vnf[0] vnfType "\"firewall\""
+par NFVSimulation.vnf[0] processingDelay 5ms
+attr unit ms
+par NFVSimulation.vnf[0] cpuRequirement 2GHz
+attr unit GHz
+par NFVSimulation.vnf[0] memRequirement 4GB
+attr unit GB
+par NFVSimulation.vnf[0] isActive true
+par NFVSimulation.vnf[1] typename "\"nfv_simulator.VNFModule\""
+par NFVSimulation.vnf[1] vnfType "\"firewall\""
+par NFVSimulation.vnf[1] processingDelay 5ms
+attr unit ms
+par NFVSimulation.vnf[1] cpuRequirement 2GHz
+attr unit GHz
+par NFVSimulation.vnf[1] memRequirement 4GB
+attr unit GB
+par NFVSimulation.vnf[1] isActive true
+par NFVSimulation.vnf[2] typename "\"nfv_simulator.VNFModule\""
+par NFVSimulation.vnf[2] vnfType "\"firewall\""
+par NFVSimulation.vnf[2] processingDelay 5ms
+attr unit ms
+par NFVSimulation.vnf[2] cpuRequirement 2GHz
+attr unit GHz
+par NFVSimulation.vnf[2] memRequirement 4GB
+attr unit GB
+par NFVSimulation.vnf[2] isActive true
+par NFVSimulation.vnf[3] typename "\"nfv_simulator.VNFModule\""
+par NFVSimulation.vnf[3] vnfType "\"firewall\""
+par NFVSimulation.vnf[3] processingDelay 5ms
+attr unit ms
+par NFVSimulation.vnf[3] cpuRequirement 2GHz
+attr unit GHz
+par NFVSimulation.vnf[3] memRequirement 4GB
+attr unit GB
+par NFVSimulation.vnf[3] isActive true
+par NFVSimulation.vnf[4] typename "\"nfv_simulator.VNFModule\""
+par NFVSimulation.vnf[4] vnfType "\"firewall\""
+par NFVSimulation.vnf[4] processingDelay 5ms
+attr unit ms
+par NFVSimulation.vnf[4] cpuRequirement 2GHz
+attr unit GHz
+par NFVSimulation.vnf[4] memRequirement 4GB
+attr unit GB
+par NFVSimulation.vnf[4] isActive true
+par NFVSimulation.vnf[5] typename "\"nfv_simulator.VNFModule\""
+par NFVSimulation.vnf[5] vnfType "\"firewall\""
+par NFVSimulation.vnf[5] processingDelay 5ms
+attr unit ms
+par NFVSimulation.vnf[5] cpuRequirement 2GHz
+attr unit GHz
+par NFVSimulation.vnf[5] memRequirement 4GB
+attr unit GB
+par NFVSimulation.vnf[5] isActive true
+par NFVSimulation.vnf[6] typename "\"nfv_simulator.VNFModule\""
+par NFVSimulation.vnf[6] vnfType "\"firewall\""
+par NFVSimulation.vnf[6] processingDelay 5ms
+attr unit ms
+par NFVSimulation.vnf[6] cpuRequirement 2GHz
+attr unit GHz
+par NFVSimulation.vnf[6] memRequirement 4GB
+attr unit GB
+par NFVSimulation.vnf[6] isActive true
+par NFVSimulation.vnf[7] typename "\"nfv_simulator.VNFModule\""
+par NFVSimulation.vnf[7] vnfType "\"firewall\""
+par NFVSimulation.vnf[7] processingDelay 5ms
+attr unit ms
+par NFVSimulation.vnf[7] cpuRequirement 2GHz
+attr unit GHz
+par NFVSimulation.vnf[7] memRequirement 4GB
+attr unit GB
+par NFVSimulation.vnf[7] isActive true
+par NFVSimulation.vnf[8] typename "\"nfv_simulator.VNFModule\""
+par NFVSimulation.vnf[8] vnfType "\"firewall\""
+par NFVSimulation.vnf[8] processingDelay 5ms
+attr unit ms
+par NFVSimulation.vnf[8] cpuRequirement 2GHz
+attr unit GHz
+par NFVSimulation.vnf[8] memRequirement 4GB
+attr unit GB
+par NFVSimulation.vnf[8] isActive true
+par NFVSimulation.vnf[9] typename "\"nfv_simulator.VNFModule\""
+par NFVSimulation.vnf[9] vnfType "\"firewall\""
+par NFVSimulation.vnf[9] processingDelay 5ms
+attr unit ms
+par NFVSimulation.vnf[9] cpuRequirement 2GHz
+attr unit GHz
+par NFVSimulation.vnf[9] memRequirement 4GB
+attr unit GB
+par NFVSimulation.vnf[9] isActive true
+par NFVSimulation.sfcManager typename "\"nfv_simulator.SFCManager\""
+par NFVSimulation.sfcManager numServers 10
+par NFVSimulation.sfcManager numSFCs 100
+par NFVSimulation.sfcManager arrivalRate 0.1Hz
+attr unit Hz
+scalar NFVSimulation.sfcManager totalSFCsReceived 1
+scalar NFVSimulation.sfcManager totalSFCsScheduled 1
+scalar NFVSimulation.sfcManager totalSFCsCompleted 0
+scalar NFVSimulation.sfcManager totalSFCsRejected 0
+scalar NFVSimulation.sfcManager sfcAcceptanceRate 1
+par NFVSimulation.trafficGen typename "\"nfv_simulator.TrafficGenerator\""
+par NFVSimulation.trafficGen packetRate 10Hz
+attr unit Hz
+par NFVSimulation.trafficGen packetSize 1500B
+attr unit B
+par NFVSimulation.trafficGen interArrivalTime 0.1s
+attr unit s
+par NFVSimulation typename "\"nfv_simulator.NFVSimulation\""
+par NFVSimulation numServers 10
+par NFVSimulation numSFCs 100
+par NFVSimulation simulationTime 1000s
+attr unit s
+

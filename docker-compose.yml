@@ -1,0 +1,37 @@
+version: "3.8"
+
+services:
+  frl-dt-framework:
+    build: .
+    container_name: frl-dt-scheduler
+    volumes:
+      - ./results:/app/results
+      - ./data:/app/data
+      - ./logs:/app/logs
+    environment:
+      - PYTHONPATH=/app/src
+      - LOG_LEVEL=INFO
+    command: python run_experiments.py --quick
+
+  # Optional: Add services for federated learning clients
+  federated-client-1:
+    build: .
+    container_name: frl-client-1
+    volumes:
+      - ./results:/app/results
+    environment:
+      - CLIENT_ID=client_1
+      - SERVER_URL=http://federated-server:8000
+    depends_on:
+      - federated-server
+
+  federated-server:
+    build: .
+    container_name: frl-server
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./results:/app/results
+    environment:
+      - SERVER_MODE=true
+      - PORT=8000
